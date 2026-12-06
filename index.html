@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>মোল্লাবাড়ী কাবাব এন্ড বিরিয়ানি হাউজ | ডিজিটাল মেনু কার্ড</title>
+  <meta name="description" content="মোল্লাবাড়ী কাবাব এন্ড বিরিয়ানি হাউজ (Mollabari Kabab & Birani House) - বাংলাবাজার, রাজেন্দ্রপুর চৌরাস্তা - ভাওয়াল মির্জাপুর রোড, গাজীপুর। ঐতিহ্যবাহী কাচ্চি, তেহারি, মোরগ পোলাও এবং কাবাব।" />
+
+  <!-- Google Fonts for Bangla & Elegant Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#14110F',
+            maroon: '#231412',
+            cardbg: '#1C1614',
+            saffron: '#F59E0B',
+            saffronHover: '#D97706',
+            cream: '#FAF6F0',
+            muted: '#C7B8A8',
+            spice: '#EF4444',
+            halal: '#10B981'
+          },
+          fontFamily: {
+            sans: ['"Hind Siliguri"', 'sans-serif'],
+            serif: ['"Noto Serif Bengali"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #14110F;
+      color: #FAF6F0;
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+    .font-display {
+      font-family: 'Noto Serif Bengali', serif;
+    }
+    .mughlai-pattern {
+      background-image: radial-gradient(rgba(245, 158, 11, 0.08) 1px, transparent 1px);
+      background-size: 22px 22px;
+    }
+    .gold-glow {
+      box-shadow: 0 0 28px rgba(245, 158, 11, 0.16);
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #14110F;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #3B2823;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F59E0B;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="mughlai-pattern min-h-screen flex flex-col selection:bg-saffron selection:text-charcoal">
+
+  <!-- Top Utility / Owner Bar -->
+  <div class="bg-maroon/95 border-b border-amber-500/20 text-xs py-2 px-4 sticky top-0 z-40 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3 text-muted">
+        <span class="inline-flex items-center gap-1.5 text-emerald-400 font-semibold">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          ১০০% হালাল খাবার
+        </span>
+        <span class="hidden sm:inline text-amber-500/40">|</span>
+        <span class="hidden sm:inline text-amber-200/90">💵 শুধুমাত্র ক্যাশ পেমেন্ট (Cash Only)</span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="toggleEditModeBtn" onclick="toggleEditMode()" class="px-3 py-1 rounded-full border border-amber-500/40 text-saffron hover:bg-saffron hover:text-charcoal transition font-semibold flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+          <span id="editModeLabel">মেনু এডিট মোড</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <header class="relative overflow-hidden border-b border-amber-500/20">
+    <!-- Background Hero Image with Mughlai Dark Gradient Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img 
+        src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=1800&q=80" 
+        alt="শাহী বিরিয়ানি ও কাবাব" 
+        class="w-full h-full object-cover object-center opacity-35 scale-105"
+        onerror="this.style.display='none'"
+      />
+      <div class="absolute inset-0 bg-gradient-to-b from-charcoal/85 via-maroon/90 to-charcoal"></div>
+    </div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-4 pt-10 pb-12 md:pt-14 md:pb-16">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+        <!-- Brand & Location Info -->
+        <div class="max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/35 text-saffron text-xs sm:text-sm font-semibold mb-4">
+            <span>🔥</span>
+            <span>ঐতিহ্যবাহী শাহী স্বাদ • গাজীপুর</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl font-extrabold text-cream leading-tight tracking-tight">
+            মোল্লাবাড়ী <span class="text-saffron">কাবাব এন্ড বিরিয়ানি</span> হাউজ
+          </h1>
+          <p class="text-amber-200/80 text-sm sm:text-base font-medium mt-1 tracking-wide">
+            Mollabari Kabab & Birani House
+          </p>
+
+          <p class="text-muted text-sm sm:text-base mt-4 leading-relaxed">
+            খাঁটি ঘি, সুগন্ধি বাসমতি চাল আর বিশেষ মশলায় তৈরি রাজকীয় কাচ্চি বিরিয়ানি, পুরান ঢাকার স্বাদের গরুর তেহারি, শাহী মোরগ পোলাও এবং কয়লার আগুনে ঝলসানো জস কাবাব।
+          </p>
+
+          <!-- Location & Service Badges -->
+          <div class="mt-5 flex flex-wrap items-center gap-2.5 text-xs sm:text-sm">
+            <a href="https://maps.app.goo.gl/AoTL3xwNcZ8Zi2Qe8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-cardbg/90 hover:bg-amber-500/20 border border-amber-500/30 text-cream px-3.5 py-2 rounded-xl transition">
+              <svg class="w-4 h-4 text-saffron shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+              <span>১৭০০ বাংলাবাজার, রাজেন্দ্রপুর চৌরাস্তা - ভাওয়াল মির্জাপুর রোড, গাজীপুর</span>
+            </a>
+          </div>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-xs text-amber-100/90">
+            <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10">🍽️ ডাইন-ইন</span>
+            <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10">🥡 টেকআউট</span>
+            <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10">🛵 হোম ডেলিভারি</span>
+            <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10">🅿️ ফ্রি পার্কিং</span>
+            <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10">📅 রিজার্ভেশন সুবিধা</span>
+          </div>
+        </div>
+
+        <!-- Quick Contact & Order Card -->
+        <div class="bg-cardbg/95 border border-amber-500/30 rounded-2xl p-5 sm:p-6 gold-glow lg:w-80 shrink-0">
+          <div class="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
+            <div>
+              <p class="text-xs text-muted">সরাসরি অর্ডার ও রিজার্ভেশন</p>
+              <p class="text-lg font-bold text-saffron mt-0.5">০১৪০০-০০১৫৫৩</p>
+            </div>
+            <span class="w-10 h-10 rounded-full bg-saffron/15 border border-saffron/30 flex items-center justify-center text-saffron text-lg">
+              📞
+            </span>
+          </div>
+
+          <div class="space-y-2.5">
+            <a href="tel:01400001553" class="w-full py-2.5 px-4 rounded-xl bg-saffron hover:bg-saffronHover text-charcoal font-bold text-sm flex items-center justify-center gap-2 transition shadow-lg shadow-amber-500/20">
+              <span>কল করে অর্ডার দিন</span>
+            </a>
+
+            <a href="https://maps.app.goo.gl/AoTL3xwNcZ8Zi2Qe8" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-white/5 hover:bg-white/10 border border-amber-500/30 text-cream font-semibold text-sm flex items-center justify-center gap-2 transition">
+              <span>গুগল ম্যাপে লোকেশন দেখুন</span>
+            </a>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs text-muted">
+            <span>পেমেন্ট পদ্ধতি:</span>
+            <span class="px-2.5 py-0.5 rounded bg-amber-500/15 text-saffron font-semibold border border-amber-500/30">শুধুমাত্র ক্যাশ (Cash)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-8">
+
+    <!-- Owner Add New Dish Panel (Visible only in Edit Mode) -->
+    <section id="ownerPanel" class="hidden mb-8 bg-maroon/70 border-2 border-dashed border-saffron/60 rounded-2xl p-5 sm:p-6">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+        <div>
+          <h2 class="font-display text-xl font-bold text-saffron">🛠️ মালিক পক্ষের মেনু ম্যানেজমেন্ট</h2>
+          <p class="text-xs text-muted mt-0.5">নতুন আইটেম যোগ করুন, দাম পরিবর্তন করুন অথবা জস স্পেশাল ব্যাজ সেট করুন।</p>
+        </div>
+        <button onclick="resetDefaultMenu()" class="px-3 py-1.5 rounded-lg bg-red-500/20 hover:bg-red-500/30 border border-red-500/40 text-red-300 text-xs font-semibold transition">
+          ডিফল্ট মেনু ফিরিয়ে আনুন
+        </button>
+      </div>
+
+      <form id="addDishForm" onsubmit="handleAddDish(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div>
+          <label class="block text-xs text-amber-200 mb-1">খাবারের নাম (বাংলায়) *</label>
+          <input type="text" id="newTitle" required placeholder="যেমন: শাহী মাটন কাচ্চি" class="w-full bg-charcoal border border-white/15 rounded-xl px-3.5 py-2 text-sm text-cream focus:outline-none focus:border-saffron" />
+        </div>
+
+        <div>
+          <label class="block text-xs text-amber-200 mb-1">ক্যাটাগরি *</label>
+          <select id="newCategory" class="w-full bg-charcoal border border-white/15 rounded-xl px-3.5 py-2 text-sm text-cream focus:outline-none focus:border-saffron">
+            <option value="biriyani">বিরিয়ানি ও পোলাও</option>
+            <option value="kabab">কাবাব ও গ্রিল</option>
+            <option value="naan">নান ও সাইড ডিশ</option>
+            <option value="drinks">ডেজার্ট ও পানীয়</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs text-amber-200 mb-1">ঝালের মাত্রা</label>
+          <select id="newSpice" class="w-full bg-charcoal border border-white/15 rounded-xl px-3.5 py-2 text-sm text-cream focus:outline-none focus:border-saffron">
+            <option value="mild">হালকা ঝাল</option>
+            <option value="medium" selected>মাঝারি ঝাল</option>
+            <option value="spicy">স্পেশাল ঝাল</option>
+            <option value="sweet">মিষ্টি / ঝালহীন</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs text-amber-200 mb-1">সাইজ ও দাম ১ (যেমন: হাফ: ২৬০) *</label>
+          <input type="text" id="newPortion1" required placeholder="হাফ: ২৬০" class="w-full bg-charcoal border border-white/15 rounded-xl px-3.5 py-2 text-sm text-cream focus:outline-none focus:border-saffron" />
+        </div>
+
+        <div>
+          <label class="block text-xs text-amber-200 mb-1">সাইজ ও দাম ২ (ঐচ্ছিক, যেমন: ফুল: ৪৫০)</label>
+          <input type="text" id="newPortion2" placeholder="ফুল: ৪৫০" class="w-full bg-charcoal border border-white/15 rounded-xl px-3.5 py-2 text-sm text-cream focus:outline-none focus:border-saffron" />
+        </div>
+
+        <div>
+          <label class="block text-xs text-amber-200 mb-1">ছবির লিংক (URL - ঐচ্ছিক)</label>
+          <input type="url" id="newImage" placeholder="https://..." class="w-full bg-charcoal border border-white/15 rounded-xl px-3.5 py-2 text-sm text-cream focus:outline-none focus:border-saffron" />
+        </div>
+
+        <div class="sm:col-span-2">
+          <label class="block text-xs text-amber-200 mb-1">সংক্ষিপ্ত বিবরণ *</label>
+          <input type="text" id="newDesc" required placeholder="খাবারের বিশেষত্ব লিখুন..." class="w-full bg-charcoal border border-white/15 rounded-xl px-3.5 py-2 text-sm text-cream focus:outline-none focus:border-saffron" />
+        </div>
+
+        <div class="flex items-end justify-between gap-3">
+          <label class="inline-flex items-center gap-2 text-sm text-amber-200 cursor-pointer pb-2">
+            <input type="checkbox" id="newJoss" class="rounded accent-saffron w-4 h-4" />
+            <span>🔥 জস স্পেশাল</span>
+          </label>
+          <button type="submit" class="px-5 py-2 rounded-xl bg-saffron hover:bg-saffronHover text-charcoal font-bold text-sm transition">
+            + আইটেম যোগ করুন
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Joss Chef's Specials Visual Gallery -->
+    <section class="mb-10">
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-saffron">শেফ'স রেকমেন্ডেশন</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-cream">🔥 জস স্পেশাল গ্যালারি</h2>
+        </div>
+        <span class="hidden sm:inline-block text-xs text-muted">গ্রাহকদের সবচেয়ে পছন্দের ৪টি পদ</span>
+      </div>
+
+      <div id="jossGalleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- Search & Filter Sticky Bar -->
+    <section class="sticky top-9 z-30 bg-charcoal/95 backdrop-blur-md py-3.5 border-y border-white/10 mb-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <!-- Category Pills -->
+        <div id="categoryTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 md:pb-0">
+          <button data-cat="all" onclick="setCategory('all')" class="cat-btn active px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap bg-saffron text-charcoal transition">
+            সব আইটেম
+          </button>
+          <button data-cat="biriyani" onclick="setCategory('biriyani')" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold whitespace-nowrap bg-cardbg text-muted hover:text-cream border border-white/10 transition">
+            🍛 বিরিয়ানি ও পোলাও
+          </button>
+          <button data-cat="kabab" onclick="setCategory('kabab')" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold whitespace-nowrap bg-cardbg text-muted hover:text-cream border border-white/10 transition">
+            🍢 কাবাব ও গ্রিল
+          </button>
+          <button data-cat="naan" onclick="setCategory('naan')" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold whitespace-nowrap bg-cardbg text-muted hover:text-cream border border-white/10 transition">
+            🫓 নান ও সাইড ডিশ
+          </button>
+          <button data-cat="drinks" onclick="setCategory('drinks')" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold whitespace-nowrap bg-cardbg text-muted hover:text-cream border border-white/10 transition">
+            🥤 ডেজার্ট ও পানীয়
+          </button>
+        </div>
+
+        <!-- Search & Quick Toggles -->
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="relative flex-1 sm:w-52">
+            <input 
+              type="text" 
+              id="searchInput" 
+              oninput="renderMenu()" 
+              placeholder="খাবার খুঁজুন (যেমন: কাচ্চি, কাবাব)..." 
+              class="w-full bg-cardbg border border-white/15 rounded-xl pl-9 pr-3 py-2 text-sm text-cream placeholder-muted/70 focus:outline-none focus:border-saffron"
+            />
+            <svg class="w-4 h-4 text-muted absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+          </div>
+
+          <button id="jossOnlyBtn" onclick="toggleJossFilter()" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-cardbg border border-amber-500/30 text-amber-200 hover:bg-amber-500/20 transition whitespace-nowrap">
+            🔥 জস পিকস
+          </button>
+
+          <select id="spiceFilter" onchange="renderMenu()" class="bg-cardbg border border-white/15 rounded-xl px-3 py-2 text-xs sm:text-sm text-cream focus:outline-none focus:border-saffron">
+            <option value="all">সব ঝাল</option>
+            <option value="mild">হালকা ঝাল</option>
+            <option value="medium">মাঝারি ঝাল</option>
+            <option value="spicy">স্পেশাল ঝাল</option>
+            <option value="sweet">মিষ্টি / পানীয়</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Grid -->
+    <section>
+      <div class="flex items-center justify-between mb-4">
+        <h2 id="menuSectionHeading" class="font-display text-xl sm:text-2xl font-bold text-cream">সম্পূর্ণ মেনু তালিকা</h2>
+        <span id="itemCountBadge" class="text-xs text-muted bg-white/5 px-3 py-1 rounded-full">১৩টি আইটেম</span>
+      </div>
+
+      <div id="menuGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Menu cards rendered dynamically -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="emptyState" class="hidden text-center py-16 bg-cardbg/60 rounded-2xl border border-white/10">
+        <p class="text-3xl mb-2">🍽️</p>
+        <h3 class="text-lg font-bold text-cream">কোনো খাবার খুঁজে পাওয়া যায়নি</h3>
+        <p class="text-sm text-muted mt-1">অন্য নাম দিয়ে খুঁজুন অথবা ফিল্টার রিসেট করুন।</p>
+        <button onclick="resetFilters()" class="mt-4 px-4 py-2 rounded-xl bg-saffron text-charcoal font-bold text-sm">
+          সব ফিল্টার মুছুন
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Order Plate Bar -->
+  <div id="floatingCartBar" class="fixed bottom-4 left-4 right-4 z-40 max-w-2xl mx-auto hidden">
+    <button onclick="openCartDrawer()" class="w-full bg-saffron hover:bg-saffronHover text-charcoal rounded-2xl p-3.5 sm:px-5 shadow-2xl shadow-black/80 flex items-center justify-between transition transform hover:scale-[1.01]">
+      <div class="flex items-center gap-3">
+        <span id="floatingCount" class="w-8 h-8 rounded-xl bg-charcoal text-saffron font-bold flex items-center justify-center text-sm">০</span>
+        <div class="text-left">
+          <p class="font-bold text-sm sm:text-base leading-tight">আপনার অর্ডার প্লেট দেখুন</p>
+          <p class="text-xs text-charcoal/80 font-medium">ক্যাশ বিল হিসাব ও অর্ডার কপি</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2 font-extrabold text-base sm:text-lg">
+        <span id="floatingTotal">৳০</span>
+        <span>→</span>
+      </div>
+    </button>
+  </div>
+
+  <!-- Slide-over Order Plate Drawer -->
+  <div id="cartDrawerOverlay" onclick="closeCartDrawer()" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+  <aside id="cartDrawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-cardbg border-l border-amber-500/30 z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header -->
+    <div class="p-5 bg-maroon border-b border-amber-500/20 flex items-center justify-between">
+      <div>
+        <h3 class="font-display text-xl font-bold text-saffron">🍽️ আপনার অর্ডার প্লেট</h3>
+        <p class="text-xs text-muted mt-0.5">মোল্লাবাড়ী কাবাব এন্ড বিরিয়ানি হাউজ</p>
+      </div>
+      <button onclick="closeCartDrawer()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-cream flex items-center justify-center text-lg">
+        ✕
+      </button>
+    </div>
+
+    <!-- Order Type Selector -->
+    <div class="px-5 pt-4">
+      <label class="block text-xs text-muted mb-1.5">অর্ডারের ধরন নির্বাচন করুন:</label>
+      <div class="grid grid-cols-3 gap-2 text-xs font-semibold">
+        <button type="button" onclick="setOrderType('ডাইন-ইন')" class="order-type-btn active py-2 rounded-xl bg-saffron text-charcoal border border-saffron">ডাইন-ইন</button>
+        <button type="button" onclick="setOrderType('টেকআউট')" class="order-type-btn py-2 rounded-xl bg-charcoal text-muted border border-white/10">টেকআউট</button>
+        <button type="button" onclick="setOrderType('হোম ডেলিভারি')" class="order-type-btn py-2 rounded-xl bg-charcoal text-muted border border-white/10">ডেলিভারি</button>
+      </div>
+    </div>
+
+    <!-- Cart Items List -->
+    <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-3">
+      <!-- Items rendered here -->
+    </div>
+
+    <!-- Drawer Footer / Bill Summary -->
+    <div class="p-5 bg-charcoal border-t border-amber-500/20 space-y-3">
+      <div class="flex items-center justify-between text-sm">
+        <span class="text-muted">মোট আইটেম:</span>
+        <span id="drawerItemCount" class="font-semibold text-cream">০টি</span>
+      </div>
+      <div class="flex items-center justify-between text-lg font-extrabold border-t border-white/10 pt-2.5">
+        <span class="text-cream">সর্বমোট ক্যাশ বিল:</span>
+        <span id="drawerTotal" class="text-saffron">৳০</span>
+      </div>
+
+      <div class="bg-amber-500/10 border border-amber-500/30 rounded-xl p-2.5 text-xs text-amber-200 flex items-center gap-2">
+        <span>💵</span>
+        <span>বিঃদ্রঃ রেস্টুরেন্টে শুধুমাত্র <strong>ক্যাশ পেমেন্ট (Cash Only)</strong> গ্রহণ করা হয়।</span>
+      </div>
+
+      <div class="grid grid-cols-1 gap-2 pt-1">
+        <button onclick="copyOrderSummary()" id="copyOrderBtn" class="w-full py-3 px-4 rounded-xl bg-saffron hover:bg-saffronHover text-charcoal font-bold text-sm flex items-center justify-center gap-2 transition">
+          <span>📋 অর্ডার লিস্ট কপি করুন (WhatsApp / SMS)</span>
+        </button>
+
+        <div class="grid grid-cols-2 gap-2">
+          <a href="tel:01400001553" class="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm text-center transition">
+            📞 কল: ০১৪০০-০০১৫৫৩
+          </a>
+          <button onclick="clearCart()" class="py-2.5 px-3 rounded-xl bg-white/5 hover:bg-red-500/20 border border-white/10 text-muted hover:text-red-300 font-semibold text-xs sm:text-sm transition">
+            প্লেট খালি করুন
+          </button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="bg-maroon border-t border-amber-500/20 mt-12 py-10 px-4 text-sm text-muted">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h4 class="font-display text-xl font-bold text-saffron">মোল্লাবাড়ী কাবাব এন্ড বিরিয়ানি হাউজ</h4>
+        <p class="text-xs text-amber-200/70 mt-0.5">Mollabari Kabab & Birani House</p>
+        <p class="mt-3 text-xs leading-relaxed">
+          ঐতিহ্যবাহী স্বাদ ও মানসম্মত খাবারের বিশ্বস্ত প্রতিষ্ঠান। পরিবার ও বন্ধুদের নিয়ে চলে আসুন আমাদের রেস্টুরেন্টে।
+        </p>
+      </div>
+
+      <div>
+        <h5 class="font-bold text-cream mb-2.5">ঠিকানা ও যোগাযোগ</h5>
+        <p class="text-xs leading-relaxed">📍 ১৭০০ বাংলাবাজার, রাজেন্দ্রপুর চৌরাস্তা - ভাওয়াল মির্জাপুর রোড, গাজীপুর</p>
+        <p class="text-xs mt-2">📞 মোবাইল: <a href="tel:01400001553" class="text-saffron font-bold hover:underline">০১৪০০-০০১৫৫৩</a></p>
+        <p class="text-xs mt-2">
+          <a href="https://maps.app.goo.gl/AoTL3xwNcZ8Zi2Qe8" target="_blank" rel="noopener noreferrer" class="text-saffron hover:underline">
+            🗺️ গুগল ম্যাপে দিকনির্দেশনা দেখুন →
+          </a>
+        </p>
+      </div>
+
+      <div>
+        <h5 class="font-bold text-cream mb-2.5">সেবাসমূহ</h5>
+        <ul class="text-xs space-y-1.5">
+          <li>✅ ১০০% হালাল খাবার</li>
+          <li>✅ ডাইন-ইন, টেকআউট ও হোম ডেলিভারি</li>
+          <li>✅ গাড়ি পার্কিংয়ের সুব্যবস্থা (Free Parking)</li>
+          <li>✅ পারিবারিক অনুষ্ঠান ও পার্টি রিজার্ভেশন</li>
+          <li class="text-amber-300 font-semibold">💵 শুধুমাত্র ক্যাশ পেমেন্ট (Cash Only)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto border-t border-white/10 mt-8 pt-4 text-center text-xs text-muted/70">
+      © মোল্লাবাড়ী কাবাব এন্ড বিরিয়ানি হাউজ • সর্বস্বত্ব সংরক্ষিত
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-16 right-4 z-50 bg-charcoal border border-saffron text-cream px-4 py-2.5 rounded-xl shadow-xl text-sm font-medium transform translate-x-full opacity-0 transition-all duration-300">
+    আইটেম যোগ করা হয়েছে!
+  </div>
+
+  <script>
+    // Inline SVG Fallback if any external photo fails to load
+    const FALLBACK_SVG = "data:image/svg+xml;utf8," + encodeURIComponent(`
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#231412"/>
+            <stop offset="100%" stop-color="#14110F"/>
+          </linearGradient>
+        </defs>
+        <rect width="600" height="400" fill="url(#g)"/>
+        <circle cx="300" cy="180" r="95" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="8 6" opacity="0.6"/>
+        <text x="300" y="190" text-anchor="middle" font-size="54">🍛</text>
+        <text x="300" y="255" text-anchor="middle" fill="#F59E0B" font-family="sans-serif" font-size="22" font-weight="bold">মোল্লাবাড়ী স্পেশাল ডিশ</text>
+      </svg>
+    `);
+
+    // Default Menu Items in Bangla
+    const DEFAULT_MENU = [
+      {
+        id: 1,
+        title: "শাহী বাসমতি কাচ্চি বিরিয়ানি",
+        category: "biriyani",
+        spice: "medium",
+        joss: true,
+        desc: "খাঁটি ঘি, জাফরান, আলুবোখারা ও নরম খাসির মাংসে দমে রান্না করা রাজকীয় কাচ্চি।",
+        image: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "হাফ প্লেট", price: 260 },
+          { label: "ফুল প্লেট", price: 450 }
+        ]
+      },
+      {
+        id: 2,
+        title: "পুরান ঢাকার স্পেশাল গরুর তেহারি",
+        category: "biriyani",
+        spice: "spicy",
+        joss: true,
+        desc: "সরিষার তেল, চিনিগুঁড়া চাল ও ছোট টুকরো গরুর মাংসের ঐতিহ্যবাহী ঝাল তেহারি।",
+        image: "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "হাফ প্লেট", price: 180 },
+          { label: "ফুল প্লেট", price: 320 }
+        ]
+      },
+      {
+        id: 3,
+        title: "মোল্লাবাড়ী স্পেশাল মোরগ পোলাও",
+        category: "biriyani",
+        spice: "mild",
+        joss: true,
+        desc: "সুগন্ধি পোলাওয়ের সাথে রোস্ট করা সোনালি মুরগি, ডিম ও বেরেস্তার দারুণ সমন্বয়।",
+        image: "https://images.unsplash.com/photo-1642821373181-696a54913e93?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "১ পিস কোয়ার্টার", price: 220 },
+          { label: "স্পেশাল ফুল", price: 360 }
+        ]
+      },
+      {
+        id: 4,
+        title: "বিফ ভুনা খিচুড়ি (ডিম ও আচারসহ)",
+        category: "biriyani",
+        spice: "spicy",
+        joss: false,
+        desc: "মুগ ডাল ও চিনিগুঁড়া চালের ভুনা খিচুড়ির সাথে কষানো গরুর মাংস ও আমের আচার।",
+        image: "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "রেগুলার", price: 210 },
+          { label: "জাম্বো প্লেট", price: 340 }
+        ]
+      },
+      {
+        id: 5,
+        title: "কয়লার আগুনে বিফ শিক কাবাব",
+        category: "kabab",
+        spice: "spicy",
+        joss: true,
+        desc: "হাতে বাটা মশলায় ম্যারিনেট করা গরুর কিমা ও সিনার মাংসের ধোঁয়াটে শিক কাবাব।",
+        image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "১ শিক", price: 160 },
+          { label: "২ শিক কম্বো", price: 300 }
+        ]
+      },
+      {
+        id: 6,
+        title: "রেশমি মালাই চিকেন কাবাব",
+        category: "kabab",
+        spice: "mild",
+        joss: false,
+        desc: "ক্রিম, কাজুবাদাম ও দইয়ে ম্যারিনেট করা মুখে লেগে থাকার মতো নরম চিকেন কাবাব।",
+        image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "১ প্লেট (৬ পিস)", price: 240 }
+        ]
+      },
+      {
+        id: 7,
+        title: "মাটন বটি কাবাব",
+        category: "kabab",
+        spice: "spicy",
+        joss: false,
+        desc: "স্পেশাল কাবাব মশলায় ঝলসানো খাসির মাংসের রসালো টুকরো।",
+        image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "১ প্লেট", price: 290 }
+        ]
+      },
+      {
+        id: 8,
+        title: "চিকেন তান্দুরি (কোয়ার্টার)",
+        category: "kabab",
+        spice: "medium",
+        joss: false,
+        desc: "মাটির তন্দুরে পোড়ানো মশলাদার গ্রিল চিকেন, সাথে পুদিনার চাটনি ও সালাদ।",
+        image: "https://images.unsplash.com/photo-1610057099443-fde8c9d50f91?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "কোয়ার্টার পিস", price: 170 },
+          { label: "হাফ চিকেন", price: 320 }
+        ]
+      },
+      {
+        id: 9,
+        title: "গার্লিক বাটার নান",
+        category: "naan",
+        spice: "sweet",
+        joss: false,
+        desc: "তন্দুরে সেঁকা নরম নান রুটির ওপর রসুন কুচি ও খাঁটি মাখনের প্রলেপ।",
+        image: "https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "১ পিস", price: 50 }
+        ]
+      },
+      {
+        id: 10,
+        title: "স্পেশাল প্লেইন নান / রুমালি রুটি",
+        category: "naan",
+        spice: "sweet",
+        joss: false,
+        desc: "কাবাবের সাথে খাওয়ার জন্য গরম গরম তন্দুরি প্লেইন নান।",
+        image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "১ পিস", price: 35 }
+        ]
+      },
+      {
+        id: 11,
+        title: "শাহী বোরহানি",
+        category: "drinks",
+        spice: "mild",
+        joss: false,
+        desc: "টক দই, পুদিনা পাতা, কাঁচামরিচ ও বিট লবণে তৈরি হজমকারক ঐতিহ্যবাহী বোরহানি।",
+        image: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "১ গ্লাস", price: 60 },
+          { label: "১ জগ (৪ গ্লাস)", price: 220 }
+        ]
+      },
+      {
+        id: 12,
+        title: "মাটির হাঁড়ির জর্দা ফিরনি",
+        category: "drinks",
+        spice: "sweet",
+        joss: false,
+        desc: "দুধ, চিনিগুঁড়া চাল, পেস্তা ও কিসমিসে তৈরি ঠান্ডা শাহী ফিরনি।",
+        image: "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "১ কাপ", price: 70 }
+        ]
+      },
+      {
+        id: 13,
+        title: "লাবাং / মিষ্টি দই",
+        category: "drinks",
+        spice: "sweet",
+        joss: false,
+        desc: "বিরিয়ানির পর তৃপ্তি মেটাতে ঠান্ডা ক্রিমি লাবাং।",
+        image: "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=800&q=80",
+        portions: [
+          { label: "১ গ্লাস", price: 65 }
+        ]
+      }
+    ];
+
+    // State
+    let menuItems = JSON.parse(localStorage.getItem('mollabari_menu_bn_v1')) || JSON.parse(JSON.stringify(DEFAULT_MENU));
+    let selectedPortions = {}; // { itemId: portionIndex }
+    let cart = []; // [{ key, id, title, portionLabel, price, qty }]
+    let activeCategory = 'all';
+    let jossOnly = false;
+    let editMode = false;
+    let orderType = 'ডাইন-ইন';
+
+    // Convert English digits to Bangla digits
+    function toBnNum(num) {
+      const bnDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+      return String(num).replace(/\d/g, d => bnDigits[d]);
+    }
+
+    // Spice Badge Helper
+    function getSpiceBadge(spice) {
+      const map = {
+        mild: { text: '🌶️ হালকা ঝাল', cls: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30' },
+        medium: { text: '🌶️🌶️ মাঝারি ঝাল', cls: 'bg-amber-500/15 text-amber-300 border-amber-500/30' },
+        spicy: { text: '🔥 স্পেশাল ঝাল', cls: 'bg-red-500/20 text-red-300 border-red-500/35' },
+        sweet: { text: '✨ মিষ্টি / ঝালহীন', cls: 'bg-sky-500/15 text-sky-300 border-sky-500/30' }
+      };
+      return map[spice] || map.medium;
+    }
+
+    // Save menu to localStorage
+    function saveMenu() {
+      localStorage.setItem('mollabari_menu_bn_v1', JSON.stringify(menuItems));
+    }
+
+    // Render Joss Specials Gallery (Top 4 Joss Picks)
+    function renderJossGallery() {
+      const container = document.getElementById('jossGalleryGrid');
+      const specials = menuItems.filter(item => item.joss).slice(0, 4);
+
+      container.innerHTML = specials.map(item => {
+        const basePortion = item.portions[0];
+        return `
+          <div class="group bg-cardbg border border-amber-500/30 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-saffron transition shadow-lg">
+            <div class="relative h-44 overflow-hidden">
+              <img 
+                src="${item.image || FALLBACK_SVG}" 
+                alt="${item.title}" 
+                onerror="this.onerror=null;this.src='${FALLBACK_SVG}'"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cardbg via-black/25 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-saffron text-charcoal text-xs font-extrabold shadow">
+                🔥 জস স্পেশাল
+              </span>
+              <span class="absolute bottom-3 right-3 px-3 py-1 rounded-xl bg-charcoal/90 border border-amber-500/40 text-saffron font-extrabold text-sm">
+                ৳${toBnNum(basePortion.price)}
+              </span>
+            </div>
+
+            <div class="p-4 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display font-bold text-base text-cream group-hover:text-saffron transition line-clamp-1">${item.title}</h3>
+                <p class="text-xs text-muted mt-1 line-clamp-2">${item.desc}</p>
+              </div>
+              <button onclick="quickAddFirstPortion(${item.id})" class="mt-3 w-full py-2 rounded-xl bg-amber-500/15 hover:bg-saffron text-saffron hover:text-charcoal border border-amber-500/35 font-bold text-xs transition">
+                + প্লেটে যোগ করুন (${basePortion.label})
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Render Main Menu Grid
+    function renderMenu() {
+      const grid = document.getElementById('menuGrid');
+      const emptyState = document.getElementById('emptyState');
+      const searchVal = document.getElementById('searchInput').value.trim().toLowerCase();
+      const spiceVal = document.getElementById('spiceFilter').value;
+
+      const filtered = menuItems.filter(item => {
+        const matchCat = activeCategory === 'all' || item.category === activeCategory;
+        const matchJoss = !jossOnly || item.joss;
+        const matchSpice = spiceVal === 'all' || item.spice === spiceVal;
+        const matchSearch = !searchVal ||
+          item.title.toLowerCase().includes(searchVal) ||
+          item.desc.toLowerCase().includes(searchVal);
+        return matchCat && matchJoss && matchSpice && matchSearch;
+      });
+
+      document.getElementById('itemCountBadge').textContent = `${toBnNum(filtered.length)}টি আইটেম`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+
+      grid.innerHTML = filtered.map(item => {
+        const pIdx = selectedPortions[item.id] || 0;
+        const currentPortion = item.portions[pIdx] || item.portions[0];
+        const spiceInfo = getSpiceBadge(item.spice);
+
+        return `
+          <article class="group bg-cardbg border ${item.joss ? 'border-amber-500/35' : 'border-white/10'} rounded-2xl overflow-hidden flex flex-col justify-between hover:border-saffron/70 transition duration-300 shadow-md">
+            <div>
+              <!-- Dish Image -->
+              <div class="relative h-48 overflow-hidden bg-maroon">
+                <img 
+                  src="${item.image || FALLBACK_SVG}" 
+                  alt="${item.title}" 
+                  onerror="this.onerror=null;this.src='${FALLBACK_SVG}'"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-cardbg via-transparent to-black/30"></div>
+
+                <!-- Top Badges -->
+                <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                  ${item.joss
+                    ? `<span class="px-2.5 py-1 rounded-full bg-saffron text-charcoal text-xs font-extrabold shadow">🔥 জস পিক</span>`
+                    : `<span></span>`
+                  }
+                  <span class="px-2.5 py-1 rounded-full border text-[11px] font-semibold backdrop-blur-md ${spiceInfo.cls}">
+                    ${spiceInfo.text}
+                  </span>
+                </div>
+
+                <!-- Floating Price Tag -->
+                <div class="absolute bottom-3 right-3 bg-charcoal/95 border border-amber-500/40 px-3 py-1 rounded-xl shadow-lg">
+                  <span class="text-saffron font-extrabold text-base">৳${toBnNum(currentPortion.price)}</span>
+                </div>
+              </div>
+
+              <!-- Content -->
+              <div class="p-4 sm:p-5">
+                <h3 class="font-display text-lg font-bold text-cream leading-snug">${item.title}</h3>
+                <p class="text-xs sm:text-sm text-muted mt-1.5 leading-relaxed">${item.desc}</p>
+
+                <!-- Portion Selector -->
+                <div class="mt-4">
+                  <span class="block text-[11px] text-muted mb-1.5">পরিমাণ নির্বাচন করুন:</span>
+                  <div class="flex flex-wrap gap-2">
+                    ${item.portions.map((p, idx) => `
+                      <button 
+                        type="button"
+                        onclick="selectPortion(${item.id}, ${idx})"
+                        class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition ${
+                          idx === pIdx
+                            ? 'bg-saffron/20 border-saffron text-saffron'
+                            : 'bg-charcoal border-white/10 text-muted hover:text-cream'
+                        }"
+                      >
+                        ${p.label} • ৳${toBnNum(p.price)}
+                      </button>
+                    `).join('')}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Footer -->
+            <div class="px-4 pb-4 sm:px-5 sm:pb-5 pt-1">
+              <button 
+                type="button"
+                onclick="addToCart(${item.id})"
+                class="w-full py-2.5 px-4 rounded-xl bg-saffron hover:bg-saffronHover text-charcoal font-bold text-sm flex items-center justify-center gap-2 transition shadow-md shadow-amber-500/10"
+              >
+                <span>+ প্লেটে যোগ করুন</span>
+                <span class="text-xs font-extrabold">(৳${toBnNum(currentPortion.price)})</span>
+              </button>
+
+              ${editMode ? `
+                <div class="mt-3 pt-3 border-t border-dashed border-amber-500/40 flex items-center justify-between gap-2 text-xs">
+                  <button onclick="toggleItemJoss(${item.id})" class="px-2.5 py-1.5 rounded-lg bg-amber-500/15 text-amber-300 hover:bg-amber-500/25 font-semibold">
+                    ${item.joss ? '★ জস বাদ দিন' : '☆ জস করুন'}
+                  </button>
+                  <button onclick="quickEditPrice(${item.id})" class="px-2.5 py-1.5 rounded-lg bg-sky-500/15 text-sky-300 hover:bg-sky-500/25 font-semibold">
+                    ✎ দাম বদলান
+                  </button>
+                  <button onclick="deleteMenuItem(${item.id})" class="px-2.5 py-1.5 rounded-lg bg-red-500/20 text-red-300 hover:bg-red-500/30 font-semibold">
+                    🗑 মুছুন
+                  </button>
+                </div>
+              ` : ''}
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Select portion
+    function selectPortion(itemId, idx) {
+      selectedPortions[itemId] = idx;
+      renderMenu();
+    }
+
+    // Category filter
+    function setCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = 'cat-btn active px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap bg-saffron text-charcoal transition';
+        } else {
+          btn.className = 'cat-btn px-4 py-2 rounded-xl text-sm font-semibold whitespace-nowrap bg-cardbg text-muted hover:text-cream border border-white/10 transition';
+        }
+      });
+
+      const titles = {
+        all: 'সম্পূর্ণ মেনু তালিকা',
+        biriyani: '🍛 বিরিয়ানি ও পোলাও সমূহ',
+        kabab: '🍢 কাবাব ও গ্রিল আইটেম',
+        naan: '🫓 নান ও সাইড ডিশ',
+        drinks: '🥤 ডেজার্ট ও পানীয়'
+      };
+      document.getElementById('menuSectionHeading').textContent = titles[cat] || 'সম্পূর্ণ মেনু তালিকা';
+      renderMenu();
+    }
+
+    // Toggle Joss Picks filter
+    function toggleJossFilter() {
+      jossOnly = !jossOnly;
+      const btn = document.getElementById('jossOnlyBtn');
+      if (jossOnly) {
+        btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-saffron text-charcoal border border-saffron transition whitespace-nowrap';
+      } else {
+        btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-cardbg border border-amber-500/30 text-amber-200 hover:bg-amber-500/20 transition whitespace-nowrap';
+      }
+      renderMenu();
+    }
+
+    // Reset all filters
+    function resetFilters() {
+      activeCategory = 'all';
+      jossOnly = false;
+      document.getElementById('searchInput').value = '';
+      document.getElementById('spiceFilter').value = 'all';
+      setCategory('all');
+      const btn = document.getElementById('jossOnlyBtn');
+      btn.className = 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-cardbg border border-amber-500/30 text-amber-200 hover:bg-amber-500/20 transition whitespace-nowrap';
+      renderMenu();
+    }
+
+    // Cart Functions
+    function addToCart(itemId) {
+      const item = menuItems.find(i => i.id === itemId);
+      if (!item) return;
+      const pIdx = selectedPortions[itemId] || 0;
+      const portion = item.portions[pIdx] || item.portions[0];
+      const key = `${item.id}_${portion.label}`;
+
+      const existing = cart.find(c => c.key === key);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          key,
+          id: item.id,
+          title: item.title,
+          portionLabel: portion.label,
+          price: portion.price,
+          qty: 1
+        });
+      }
+
+      updateCartUI();
+      showToast(`"${item.title}" প্লেটে যোগ হয়েছে`);
+    }
+
+    function quickAddFirstPortion(itemId) {
+      selectedPortions[itemId] = 0;
+      addToCart(itemId);
+    }
+
+    function updateQty(key, delta) {
+      const idx = cart.findIndex(c => c.key === key);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      updateCartUI();
+    }
+
+    function clearCart() {
+      cart = [];
+      updateCartUI();
+    }
+
+    function setOrderType(type) {
+      orderType = type;
+      document.querySelectorAll('.order-type-btn').forEach(btn => {
+        if (btn.textContent.trim() === type || (type === 'হোম ডেলিভারি' && btn.textContent.trim() === 'ডেলিভারি')) {
+          btn.className = 'order-type-btn active py-2 rounded-xl bg-saffron text-charcoal border border-saffron';
+        } else {
+          btn.className = 'order-type-btn py-2 rounded-xl bg-charcoal text-muted border border-white/10';
+        }
+      });
+    }
+
+    function updateCartUI() {
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      const totalAmount = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+      const floatingBar = document.getElementById('floatingCartBar');
+      if (totalQty > 0) {
+        floatingBar.classList.remove('hidden');
+      } else {
+        floatingBar.classList.add('hidden');
+      }
+
+      document.getElementById('floatingCount').textContent = toBnNum(totalQty);
+      document.getElementById('floatingTotal').textContent = `৳${toBnNum(totalAmount)}`;
+      document.getElementById('drawerItemCount').textContent = `${toBnNum(totalQty)}টি`;
+      document.getElementById('drawerTotal').textContent = `৳${toBnNum(totalAmount)}`;
+
+      const container = document.getElementById('cartItemsContainer');
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-12 text-muted">
+            <p class="text-4xl mb-2">🍽️</p>
+            <p class="font-semibold text-cream">আপনার প্লেট এখন খালি</p>
+            <p class="text-xs mt-1">মেনু থেকে পছন্দের বিরিয়ানি বা কাবাব যোগ করুন।</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = cart.map(item => `
+        <div class="bg-charcoal border border-white/10 rounded-xl p-3.5 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <h4 class="font-bold text-sm text-cream truncate">${item.title}</h4>
+            <p class="text-xs text-muted mt-0.5">${item.portionLabel} • ৳${toBnNum(item.price)} × ${toBnNum(item.qty)}</p>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="updateQty('${item.key}', -1)" class="w-7 h-7 rounded-lg bg-white/10 hover:bg-white/20 text-cream font-bold flex items-center justify-center">−</button>
+            <span class="w-6 text-center text-sm font-bold text-saffron">${toBnNum(item.qty)}</span>
+            <button onclick="updateQty('${item.key}', 1)" class="w-7 h-7 rounded-lg bg-saffron text-charcoal font-bold flex items-center justify-center">+</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openCartDrawer() {
+      document.getElementById('cartDrawerOverlay').classList.remove('hidden');
+      document.getElementById('cartDrawer').classList.remove('translate-x-full');
+    }
+
+    function closeCartDrawer() {
+      document.getElementById('cartDrawerOverlay').classList.add('hidden');
+      document.getElementById('cartDrawer').classList.add('translate-x-full');
+    }
+
+    // Copy formatted order summary for WhatsApp / SMS
+    function copyOrderSummary() {
+      if (cart.length === 0) {
+        showToast('আগে প্লেটে খাবার যোগ করুন!');
+        return;
+      }
+
+      const totalAmount = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      const lines = [
+        '🍽️ *মোল্লাবাড়ী কাবাব এন্ড বিরিয়ানি হাউজ*',
+        `📦 অর্ডারের ধরন: ${orderType}`,
+        '--------------------------',
+        ...cart.map((c, i) => `${toBnNum(i + 1)}. ${c.title} (${c.portionLabel}) × ${toBnNum(c.qty)} = ৳${toBnNum(c.price * c.qty)}`),
+        '--------------------------',
+        `💰 *সর্বমোট ক্যাশ বিল: ৳${toBnNum(totalAmount)}*`,
+        '📍 বাংলাবাজার, রাজেন্দ্রপুর চৌরাস্তা - ভাওয়াল মির্জাপুর রোড, গাজীপুর',
+        '📞 ০১৪০০-০০১৫৫৩'
+      ];
+
+      navigator.clipboard.writeText(lines.join('\n')).then(() => {
+        showToast('অর্ডার লিস্ট কপি হয়েছে! WhatsApp বা SMS-এ পেস্ট করুন।');
+      }).catch(() => {
+        showToast('অর্ডার প্রস্তুত! কল করুন: ০১৪০০-০০১৫৫৩');
+      });
+    }
+
+    // Owner Edit Mode Functions
+    function toggleEditMode() {
+      editMode = !editMode;
+      const panel = document.getElementById('ownerPanel');
+      const label = document.getElementById('editModeLabel');
+      const btn = document.getElementById('toggleEditModeBtn');
+
+      if (editMode) {
+        panel.classList.remove('hidden');
+        label.textContent = 'এডিট মোড চালু';
+        btn.classList.add('bg-saffron', 'text-charcoal');
+      } else {
+        panel.classList.add('hidden');
+        label.textContent = 'মেনু এডিট মোড';
+        btn.classList.remove('bg-saffron', 'text-charcoal');
+      }
+      renderMenu();
+    }
+
+    function parsePortionInput(str) {
+      if (!str || !str.trim()) return null;
+      const parts = str.split(':');
+      if (parts.length === 2) {
+        const label = parts[0].trim();
+        const price = parseInt(parts[1].replace(/[^\d]/g, ''), 10);
+        if (label && !isNaN(price)) return { label, price };
+      }
+      const fallbackPrice = parseInt(str.replace(/[^\d]/g, ''), 10);
+      if (!isNaN(fallbackPrice)) return { label: 'রেগুলার', price: fallbackPrice };
+      return null;
+    }
+
+    function handleAddDish(e) {
+      e.preventDefault();
+      const title = document.getElementById('newTitle').value.trim();
+      const category = document.getElementById('newCategory').value;
+      const spice = document.getElementById('newSpice').value;
+      const p1 = parsePortionInput(document.getElementById('newPortion1').value);
+      const p2 = parsePortionInput(document.getElementById('newPortion2').value);
+      const image = document.getElementById('newImage').value.trim();
+      const desc = document.getElementById('newDesc').value.trim();
+      const joss = document.getElementById('newJoss').checked;
+
+      if (!title || !p1 || !desc) {
+        showToast('সঠিক তথ্য ও দাম লিখুন (যেমন: হাফ: ২৬০)');
+        return;
+      }
+
+      const portions = [p1];
+      if (p2) portions.push(p2);
+
+      menuItems.unshift({
+        id: Date.now(),
+        title,
+        category,
+        spice,
+        joss,
+        desc,
+        image: image || FALLBACK_SVG,
+        portions
+      });
+
+      saveMenu();
+      renderJossGallery();
+      renderMenu();
+      e.target.reset();
+      showToast(`"${title}" মেনুতে যোগ করা হয়েছে!`);
+    }
+
+    function toggleItemJoss(id) {
+      const item = menuItems.find(i => i.id === id);
+      if (!item) return;
+      item.joss = !item.joss;
+      saveMenu();
+      renderJossGallery();
+      renderMenu();
+    }
+
+    function quickEditPrice(id) {
+      const item = menuItems.find(i => i.id === id);
+      if (!item) return;
+      const currentPrice = item.portions[0].price;
+      const input = prompt(`"${item.title}" (${item.portions[0].label})-এর নতুন দাম লিখুন (ইংরেজি সংখ্যায়):`, currentPrice);
+      if (input === null) return;
+      const newPrice = parseInt(input.replace(/[^\d]/g, ''), 10);
+      if (!isNaN(newPrice) && newPrice > 0) {
+        item.portions[0].price = newPrice;
+        saveMenu();
+        renderJossGallery();
+        renderMenu();
+        showToast('দাম আপডেট করা হয়েছে!');
+      }
+    }
+
+    function deleteMenuItem(id) {
+      if (!confirm('আপনি কি নিশ্চিতভাবে এই আইটেমটি মেনু থেকে মুছে ফেলতে চান?')) return;
+      menuItems = menuItems.filter(i => i.id !== id);
+      saveMenu();
+      renderJossGallery();
+      renderMenu();
+      showToast('আইটেম মুছে ফেলা হয়েছে।');
+    }
+
+    function resetDefaultMenu() {
+      if (!confirm('সব পরিবর্তন মুছে ডিফল্ট বাংলা মেনু ফিরিয়ে আনবেন?')) return;
+      menuItems = JSON.parse(JSON.stringify(DEFAULT_MENU));
+      saveMenu();
+      renderJossGallery();
+      renderMenu();
+      showToast('ডিফল্ট মেনু ফিরিয়ে আনা হয়েছে!');
+    }
+
+    // Toast Notification
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('translate-x-full', 'opacity-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-x-full', 'opacity-0');
+      }, 2600);
+    }
+
+    // Initial Render
+    renderJossGallery();
+    renderMenu();
+    updateCartUI();
+  </script>
+</body>
+</html>
